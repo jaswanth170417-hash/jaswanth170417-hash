@@ -1,43 +1,75 @@
-![Jaswanth Kommoju · Frontend and Django developer · 99 to 27 SQL queries in a local Medicine-Timing benchmark](./assets/profile.svg)
+<h1 align="center">Hi 👋, I'm Jaswanth</h1>
 
-**[Portfolio](https://jaswanth1704.vercel.app/)**　 / 　**[LinkedIn](https://linkedin.com/in/jaswanth1704)**　 / 　**[Try Medicine-Timing](https://medicine-timing.onrender.com/)**
+<h3 align="center">
+Python & Django Developer | Frontend Developer
+</h3>
 
-I build web apps for everyday healthcare tasks. My favorite part is following a click from the interface to the database and finding work the app can skip.
-
-## Behind one click
-
-In [**Medicine-Timing**](https://github.com/jaswanth170417-hash/Medicine-Timing), saving one medicine with 12 reminder times used to take **99 SQL queries**. I brought that down to **27** in a local test.
-
-The dashboard had a different problem. It needed daily, weekly and monthly totals. I grouped the counts by date in SQL so the dashboard could reuse the same results. The mobile app can now request all three periods in one call.
-
-| What the user does | SQL queries before | After |
-| :--- | ---: | ---: |
-| Save a medicine with 12 reminder times | 99 | **27** |
-| Check daily, weekly and monthly totals via the API | 12 | **4** |
-| Open the dashboard with five upcoming reminders | 14 | **9** |
-
-[Read the performance audit](https://github.com/jaswanth170417-hash/Medicine-Timing/blob/main/documentation/performance-audit.md) · Measured with Django’s test client and in-memory SQLite. Production results may differ.
-
-## Explore my work
-
-### [Medicine-Timing ↗](https://github.com/jaswanth170417-hash/Medicine-Timing)
-
-See today’s reminders, track doses and check upcoming appointments in one dashboard.
-
-[Live app](https://medicine-timing.onrender.com/) · [API guide](https://github.com/jaswanth170417-hash/Medicine-Timing/blob/main/documentation/MedTime.md) · [Source code](https://github.com/jaswanth170417-hash/Medicine-Timing)
-
-### [Blood Donor Finder ↗](https://github.com/jaswanth170417-hash/Blood-Donor-Finder)
-
-Search by blood group and location to narrow the donor list, then submit a donation request.
-
-[Source code and setup](https://github.com/jaswanth170417-hash/Blood-Donor-Finder#readme)
-
-## Tools I use
-
-**Interface**　 HTML · CSS · JavaScript  
-**Backend**　 Python · Django · REST APIs  
-**Data**　 PostgreSQL · SQLite · Supabase
+<p align="center">
+Building practical applications and solving real-world problems through technology.
+</p>
 
 ---
 
-**Get in touch**　 [Message me on LinkedIn](https://linkedin.com/in/jaswanth1704) or [visit my portfolio](https://jaswanth1704.vercel.app/).
+## 👨‍💻 About Me
+
+- 🎓 Diploma student in Computer Science & AI
+- 💻 Frontend Developer Intern at SB Software Services
+- 🚀 Interested in Full-Stack Development
+- 🐍 Working with Python and Django
+- 🏥 Building healthcare technology solutions
+- 📍 Rajahmundry, Andhra Pradesh, India
+
+## 🛠️ Technical Skills
+
+- Languages: Python, HTML, CSS, JavaScript
+- Backend: Django
+- Database: PostgreSQL, Supabase
+- Frontend: HTML, CSS, JavaScript
+- Tools: Git, GitHub
+
+## 🚀 Featured Projects
+
+### 1. Medicine Timing
+Smart medicine reminder and management platform.
+
+- Medication reminders
+- Dose history
+- Refill tracking
+- Appointment management
+
+[View Project](https://github.com/jaswanth170417-hash/Medicine-Timing)
+
+### 2. Blood Donor Finder
+Healthcare platform connecting blood donors with patients.
+
+- Blood group-based donor search
+- Location-based discovery
+- Django backend
+
+[View Project](https://github.com/jaswanth170417-hash/Blood-Donor-Finder)
+
+### 3. Personal Portfolio
+
+My personal portfolio showcasing my development work.
+
+[Live Portfolio](https://portfolio-81a2.onrender.com/)
+
+## 🏆 Achievements
+
+| Achievement | Details |
+|---|---|
+| Internship | Frontend Developer Intern |
+| Certification | Internship Completion Certificate |
+| Education | Diploma in CSE-AI |
+
+## 🤝 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/jaswanth1704
+- Portfolio: https://portfolio-81a2.onrender.com/
+- GitHub: https://github.com/jaswanth170417-hash
+
+---
+
+<p align="center">
+  <b>Building. Learning. Improving. 🚀</b>
+</p>
