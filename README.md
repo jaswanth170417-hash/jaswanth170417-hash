@@ -5,7 +5,8 @@ Python & Django Developer | Frontend Developer
 </h3>
 
 <p align="center">
-I build Django apps for medication reminders and blood donor search.<br />\n<a href="https://jaswanth1704.vercel.app/">Portfolio</a> · <a href="https://linkedin.com/in/jaswanth1704">LinkedIn</a> · <a href="https://medicine-timing.onrender.com/">Medicine Timing demo</a>
+I build Django apps for medication reminders and blood donor search.<br />
+<a href="https://jaswanth1704.vercel.app/">Portfolio</a> · <a href="https://linkedin.com/in/jaswanth1704">LinkedIn</a> · <a href="https://medicine-timing.onrender.com/">Medicine Timing demo</a>
 </p>
 
 ---
