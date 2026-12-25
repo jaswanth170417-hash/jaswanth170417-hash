@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 264" width="1000" height="264">
+<title>Jaswanth Kommoju — Frontend and Django developer. Medicine-Timing local benchmark, 99 to 27 SQL queries.</title>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#29415a"/></pattern></defs>
+<rect width="1000" height="264" rx="20" fill="#091727"/>
+<rect x="600" width="390" height="264" fill="url(#dots)"/>
+<path d="M570 38V226" stroke="#32475b"/>
+<g font-family="monospace" font-size="18" fill="#7ef2d2">
+<path d="M46 42h22v13H46zM74 42h13v13H74z" fill="#7ef2d2"/>
+<text x="101" y="55" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+<text x="44" y="134" font-family="Arial,sans-serif" font-size="49" font-weight="700" fill="#f6f8ff">Jaswanth Kommoju</text>
+<text x="46" y="182" font-family="Arial,sans-serif" font-size="28" fill="#c5d6ec">Frontend &amp; Django developer</text>
+<path d="M46 218h92" stroke="#7ef2d2" stroke-width="4"/>
+<text x="614" y="56">MEDICINE-TIMING / LOCAL SQL</text>
+<text x="614" y="116" fill="#fff" font-size="44" font-weight="bold">99 → 27</text>
+<text x="614" y="157" fill="#c5d6ec">Before</text><rect x="705" y="143" width="242" height="15" rx="3" fill="#a9afff"/>
+<text x="614" y="193">After</text><rect x="705" y="179" width="66" height="15" rx="3" fill="#7ef2d2"/>
+<text x="614" y="231" fill="#c5d6ec" font-size="17">Queries per 12-time schedule</text>
+</g></svg>
