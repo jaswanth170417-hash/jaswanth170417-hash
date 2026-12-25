@@ -5,7 +5,7 @@ Python & Django Developer | Frontend Developer
 </h3>
 
 <p align="center">
-Building practical applications and solving real-world problems through technology.
+I build Django apps for medication reminders and blood donor search.<br />\n<a href="https://jaswanth1704.vercel.app/">Portfolio</a> · <a href="https://linkedin.com/in/jaswanth1704">LinkedIn</a> · <a href="https://medicine-timing.onrender.com/">Medicine Timing demo</a>
 </p>
 
 ---
@@ -21,7 +21,7 @@ Building practical applications and solving real-world problems through technolo
 
 ## 🛠️ Technical Skills
 
-- Languages: Python, HTML, CSS, JavaScript
+- Languages: Python, JavaScript
 - Backend: Django
 - Database: PostgreSQL, Supabase
 - Frontend: HTML, CSS, JavaScript
@@ -30,7 +30,7 @@ Building practical applications and solving real-world problems through technolo
 ## 🚀 Featured Projects
 
 ### 1. Medicine Timing
-Smart medicine reminder and management platform.
+[Live web app](https://medicine-timing.onrender.com/) · [Dashboard preview](https://github.com/jaswanth170417-hash/Medicine-Timing/blob/main/documentation/screenshots/dashboard.png) · [API documentation](https://github.com/jaswanth170417-hash/Medicine-Timing/blob/main/documentation/MedTime.md)
 
 - Medication reminders
 - Dose history
@@ -40,7 +40,7 @@ Smart medicine reminder and management platform.
 [View Project](https://github.com/jaswanth170417-hash/Medicine-Timing)
 
 ### 2. Blood Donor Finder
-Healthcare platform connecting blood donors with patients.
+Search by blood group and location, then follow a request through staff review. [Try the local walkthrough](https://github.com/jaswanth170417-hash/Blood-Donor-Finder#demo-walkthrough).
 
 - Blood group-based donor search
 - Location-based discovery
@@ -52,12 +52,13 @@ Healthcare platform connecting blood donors with patients.
 
 My personal portfolio showcasing my development work.
 
-[Live Portfolio](https://portfolio-81a2.onrender.com/)
+[Live Portfolio](https://jaswanth1704.vercel.app/)
 
 ## 🏆 Achievements
 
 | Achievement | Details |
 |---|---|
+| Django performance | [Reduced SQL queries from 99 to 27](https://github.com/jaswanth170417-hash/Medicine-Timing/blob/main/documentation/performance-audit.md) when saving 12 reminder times in a local SQLite benchmark. |
 | Internship | Frontend Developer Intern |
 | Certification | Internship Completion Certificate |
 | Education | Diploma in CSE-AI |
@@ -65,7 +66,7 @@ My personal portfolio showcasing my development work.
 ## 🤝 Connect With Me
 
 - LinkedIn: https://linkedin.com/in/jaswanth1704
-- Portfolio: https://portfolio-81a2.onrender.com/
+- Portfolio: https://jaswanth1704.vercel.app/
 - GitHub: https://github.com/jaswanth170417-hash
 
 ---
